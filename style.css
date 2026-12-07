@@ -859,22 +859,21 @@ body.tun .oy {
     position: relative;
     display: grid;
     place-items: center;
-    padding: 36px 40px;
+    padding: 0;
+    overflow: hidden;
     background: var(--media-bg);
 }
 
 .muqova {
     display: block;
     width: 100%;
-    max-width: 170px;
     aspect-ratio: 2 / 3;
-    object-fit: contain;
-    mix-blend-mode: multiply;
+    object-fit: cover;
     transition: transform 0.4s ease;
 }
 
 .kitob:hover .muqova {
-    transform: scale(1.05) rotate(-2deg);
+    transform: scale(1.06);
 }
 
 .teg {
@@ -1590,10 +1589,6 @@ body.tun .oy {
         gap: 12px;
     }
 
-    .kitob-rasm {
-        padding: 24px 20px;
-    }
-
     .kitob-ich {
         padding: 14px;
     }
@@ -1665,5 +1660,551 @@ body.tun .oy {
         flex-direction: column;
         gap: 16px;
         text-align: center;
+    }
+}
+
+
+/* ===== Savat paneli, xabarnoma, bo'sh natija, animatsiya ===== */
+
+.qulf {
+    overflow: hidden;
+}
+
+.qoplama {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(18, 24, 21, 0.55);
+    backdrop-filter: blur(3px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.qoplama-ochiq {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.savat-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 201;
+    display: flex;
+    flex-direction: column;
+    width: min(420px, 100%);
+    height: 100%;
+    background: var(--bg);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.35s ease, visibility 0.35s;
+}
+
+.savat-ochiq {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.savat-bosh {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 24px;
+    border-bottom: 1px solid var(--line);
+}
+
+.savat-sarlavha {
+    font-family: var(--font-serif);
+    font-size: 24px;
+}
+
+.savat-yopish {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 26px;
+    line-height: 1;
+    color: var(--ink-soft);
+    transition: var(--transition);
+}
+
+.savat-yopish:hover {
+    background: var(--bg-alt);
+    color: var(--ink);
+}
+
+.savat-tana {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 24px;
+}
+
+.savat-bosh-matn {
+    padding: 60px 10px;
+    text-align: center;
+    color: var(--ink-soft);
+}
+
+.savat-bosh-matn[hidden],
+.savat-past[hidden] {
+    display: none;
+}
+
+.savat-element {
+    position: relative;
+    display: flex;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.savat-rasm {
+    flex-shrink: 0;
+    width: 64px;
+    height: 92px;
+    padding: 6px;
+    border-radius: 10px;
+    background: var(--media-bg);
+    object-fit: contain;
+    mix-blend-mode: normal;
+}
+
+.savat-malumot {
+    flex: 1;
+    min-width: 0;
+}
+
+.savat-nom {
+    padding-right: 28px;
+    font-family: var(--font-serif);
+    font-size: 16px;
+}
+
+.savat-muallif {
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: var(--ink-soft);
+}
+
+.savat-qator {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.miqdor {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+}
+
+.miqdor button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.miqdor button:hover {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.miqdor span {
+    min-width: 24px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.savat-narx {
+    font-size: 15px;
+    color: var(--primary);
+}
+
+.savat-ochir {
+    position: absolute;
+    top: 14px;
+    right: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 20px;
+    line-height: 1;
+    color: var(--ink-soft);
+    transition: var(--transition);
+}
+
+.savat-ochir:hover {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.savat-past {
+    padding: 20px 24px 24px;
+    border-top: 1px solid var(--line);
+    background: var(--surface);
+}
+
+.savat-jami {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    font-size: 17px;
+}
+
+.savat-jami strong {
+    font-size: 22px;
+    color: var(--primary);
+}
+
+.savat-buyurtma {
+    width: 100%;
+    justify-content: center;
+}
+
+.savat-tozalash {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--ink-soft);
+    text-decoration: underline;
+}
+
+.savat-tozalash:hover {
+    color: var(--accent);
+}
+
+.toast-quti {
+    position: fixed;
+    left: 50%;
+    bottom: 28px;
+    z-index: 300;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: max-content;
+    max-width: calc(100% - 32px);
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.toast {
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: var(--deep);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+    animation: toast-kirish 0.3s ease both;
+}
+
+body.tun .toast {
+    background: var(--primary);
+}
+
+.toast-chiqish {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+@keyframes toast-kirish {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bosh-natija {
+    display: none;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.bosh-natija-korinadi {
+    display: block;
+}
+
+.bosh-natija-nom {
+    margin-bottom: 6px;
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.bosh-natija-matn {
+    margin-bottom: 22px;
+    color: var(--ink-soft);
+}
+
+.paydo:not(.korindi) {
+    opacity: 0;
+    transform: translateY(24px);
+}
+
+.paydo.korindi {
+    transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.3s ease;
+}
+
+.menyu-link:focus-visible,
+.btn:focus-visible,
+.tab:focus-visible,
+.ikon-btn:focus-visible,
+.savat-btn:focus-visible,
+.like:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .paydo:not(.korindi) {
+        opacity: 1;
+        transform: none;
+    }
+
+    .savat-panel,
+    .qoplama,
+    .toast {
+        transition: none;
+        animation: none;
+    }
+}
+
+
+/* ===== Footer ijtimoiy tarmoq ikonkalari (PNG) ===== */
+
+.tarmoq img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    transition: filter var(--transition);
+}
+
+.tarmoq:hover img {
+    filter: brightness(0);
+}
+
+/* ===== Yordam sahifasi ===== */
+
+.yordam-bosh {
+    padding: 80px 0 60px;
+    background: var(--bg-alt);
+    text-align: center;
+}
+
+.yordam-nom {
+    margin: 10px auto 16px;
+    max-width: 720px;
+    font-family: var(--font-serif);
+    font-size: clamp(32px, 5vw, 48px);
+}
+
+.yordam-matn {
+    max-width: 560px;
+    margin: 0 auto 28px;
+    color: var(--ink-soft);
+}
+
+.yordam-tez {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.yordam-tez a {
+    display: block;
+    padding: 10px 20px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.yordam-tez a:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+.yordam-bolim {
+    scroll-margin-top: 80px;
+}
+
+.yordam-alt {
+    background: var(--bg-alt);
+}
+
+.yordam-kartalar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.yordam-karta {
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.yordam-karta h3 {
+    margin-bottom: 10px;
+    font-family: var(--font-serif);
+    font-size: 20px;
+}
+
+.yordam-karta p {
+    color: var(--ink-soft);
+    font-size: 15px;
+}
+
+.yordam-qadam {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    counter-reset: qadam;
+}
+
+.yordam-qadam li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 24px 24px 24px 80px;
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    counter-increment: qadam;
+}
+
+.yordam-qadam li::before {
+    content: counter(qadam);
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+}
+
+.yordam-qadam span {
+    color: var(--ink-soft);
+    font-size: 15px;
+}
+
+.savol-royxat {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 820px;
+}
+
+.savol {
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.savol summary {
+    position: relative;
+    padding: 20px 56px 20px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.savol summary::-webkit-details-marker {
+    display: none;
+}
+
+.savol summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 24px;
+    transform: translateY(-50%);
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--accent);
+    transition: transform 0.3s ease;
+}
+
+.savol[open] summary::after {
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.savol p {
+    padding: 0 24px 22px;
+    color: var(--ink-soft);
+    font-size: 15px;
+}
+
+.yordam-aloqa {
+    padding-top: 60px;
+}
+
+.yordam-aloqa-quti {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 48px;
+    border-radius: 32px;
+    background: var(--primary);
+    color: #fff;
+}
+
+.yordam-aloqa-nom {
+    margin-bottom: 6px;
+    font-family: var(--font-serif);
+    font-size: 28px;
+}
+
+.yordam-aloqa-tugmalar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.yordam-email {
+    border-color: rgba(255, 255, 255, 0.5);
+    color: #fff;
+}
+
+@media (max-width: 900px) {
+    .yordam-kartalar,
+    .yordam-qadam {
+        grid-template-columns: 1fr;
+    }
+
+    .yordam-aloqa-quti {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 24px;
     }
 }

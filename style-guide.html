@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitobxon — Style Guide</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-guide.css">
+</head>
+<body>
+
+    <header class="sg-hero">
+        <div class="sg-wrap">
+            <div class="sg-logo"><span class="sg-logo__mark">K</span> Kitobxon</div>
+            <h1 class="sg-hero__title">Style Guide</h1>
+            <p class="sg-hero__text">Onlayn kitob do'koni landing sahifasining dizayn tizimi: ranglar, shriftlar, o'lchamlar, komponentlar, animatsiyalar va g'oyalar.</p>
+            <ul class="sg-hero__meta">
+                <li><strong>Stil</strong> Issiq, klassik kutubxona + zamonaviy minimalizm</li>
+                <li><strong>Fayllar</strong> index.html · style.css · script.js · img/</li>
+                <li><strong>Mavzular</strong> Light va Dark</li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="sg-wrap">
+
+        <section class="sg-section">
+            <span class="sg-num">01</span>
+            <h2 class="sg-title">Konsepsiya</h2>
+            <div class="sg-grid sg-grid--3">
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Qog'oz va siyoh</h3>
+                    <p>Krem fon eski kitob sahifasini, to'q yashil esa muqova charmini eslatadi. Sayt "kitob do'koniga kirgandek" iliq tuyulishi kerak.</p>
+                </div>
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Serif + Sans</h3>
+                    <p>Sarlavhalar Playfair Display bilan nafis va adabiy, oddiy matn Inter bilan toza va oson o'qiladi. Kontrast ierarxiyani aniq qiladi.</p>
+                </div>
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Yumshoq harakat</h3>
+                    <p>Hamma hover va o'tishlar 0.3s ease. Kartalar ko'tariladi, muqovalar egiladi, fikrlar to'xtovsiz suzadi. Hech narsa keskin emas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">02</span>
+            <h2 class="sg-title">Ranglar — Light</h2>
+            <div class="sg-swatches">
+                <div class="sg-swatch"><div class="sg-swatch__color c-bg"></div><strong>--bg</strong><code>#FAF6EF</code><span>Asosiy fon</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-bg-alt"></div><strong>--bg-alt</strong><code>#F2EBDF</code><span>Kitoblar, fikrlar foni</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-surface"></div><strong>--surface</strong><code>#FFFFFF</code><span>Kartalar</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-ink"></div><strong>--ink</strong><code>#1F2A24</code><span>Asosiy matn</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-ink-soft"></div><strong>--ink-soft</strong><code>#5D6660</code><span>Ikkinchi darajali matn</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-line"></div><strong>--line</strong><code>#E4DCCD</code><span>Chegaralar</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-primary"></div><strong>--primary</strong><code>#1F4D3A</code><span>Tugmalar, aksent blok</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-primary-dark"></div><strong>--primary-dark</strong><code>#163A2B</code><span>Tugma hover</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-accent"></div><strong>--accent</strong><code>#C8643B</code><span>Eyebrow, badge, like</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-accent-soft"></div><strong>--accent-soft</strong><code>#F6E2D6</code><span>Ikon foni, obuna bloki</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color c-gold"></div><strong>--gold</strong><code>#D9A441</code><span>Yulduzlar, chegirma</span></div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">03</span>
+            <h2 class="sg-title">Ranglar — Dark</h2>
+            <div class="sg-swatches">
+                <div class="sg-swatch"><div class="sg-swatch__color d-bg"></div><strong>--bg</strong><code>#121815</code><span>Asosiy fon</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-bg-alt"></div><strong>--bg-alt</strong><code>#19211D</code><span>Ikkinchi fon</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-surface"></div><strong>--surface</strong><code>#212B26</code><span>Kartalar</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-ink"></div><strong>--ink</strong><code>#EEE8DD</code><span>Asosiy matn</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-ink-soft"></div><strong>--ink-soft</strong><code>#A7B0AA</code><span>Ikkinchi matn</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-line"></div><strong>--line</strong><code>#2F3B35</code><span>Chegaralar</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-primary"></div><strong>--primary</strong><code>#3B8A66</code><span>Yorqinroq yashil</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-accent"></div><strong>--accent</strong><code>#E07A4F</code><span>Yorqinroq terrakota</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-accent-soft"></div><strong>--accent-soft</strong><code>#33261F</code><span>Ikon foni</span></div>
+                <div class="sg-swatch"><div class="sg-swatch__color d-footer"></div><strong>--footer-bg</strong><code>#0B0F0D</code><span>Footer</span></div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">04</span>
+            <h2 class="sg-title">Rang kombinatsiyalari</h2>
+            <div class="sg-grid sg-grid--3">
+                <div class="sg-combo combo-1"><strong>Matn krem fonda</strong><span>#1F2A24 / #FAF6EF</span></div>
+                <div class="sg-combo combo-2"><strong>Oq matn yashilda</strong><span>#FFFFFF / #1F4D3A</span></div>
+                <div class="sg-combo combo-3"><strong>Terrakota pushtida</strong><span>#C8643B / #F6E2D6</span></div>
+                <div class="sg-combo combo-4"><strong>To'q matn oltinda</strong><span>#1F2A24 / #D9A441</span></div>
+                <div class="sg-combo combo-5"><strong>Oltin to'q yashilda</strong><span>#D9A441 / #1F4D3A</span></div>
+                <div class="sg-combo combo-6"><strong>Dark: krem matn</strong><span>#EEE8DD / #121815</span></div>
+            </div>
+            <h3 class="sg-subtitle">Kategoriya gradientlari</h3>
+            <div class="sg-grid sg-grid--6">
+                <div class="sg-grad g-1">Badiiy<span>#2C6A50 → #163A2B</span></div>
+                <div class="sg-grad g-2">Biznes<span>#E8B85A → #B8812A</span></div>
+                <div class="sg-grad g-3">Psixologiya<span>#7C4A76 → #4A2A4F</span></div>
+                <div class="sg-grad g-4">Bolalar<span>#6FB2D6 → #3A7CA5</span></div>
+                <div class="sg-grad g-5">Tarix<span>#D97B50 → #A2492A</span></div>
+                <div class="sg-grad g-6">Ilmiy<span>#34507A → #1C2C47</span></div>
+            </div>
+            <p class="sg-note">Gradientlar fon rasmi ustiga yarim shaffof (0.25–0.95) qatlam sifatida qo'yiladi: pastga qarab to'qlashadi, shunda oq matn doim o'qiladi.</p>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">05</span>
+            <h2 class="sg-title">Shriftlar</h2>
+            <div class="sg-grid sg-grid--2">
+                <div class="sg-font">
+                    <span class="sg-font__label">Sarlavhalar</span>
+                    <div class="sg-font__sample serif">Aa</div>
+                    <h3 class="sg-font__name serif">Playfair Display</h3>
+                    <p>600, 700, 600 italic · Georgia, serif zaxira</p>
+                    <p class="serif sg-font__abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</p>
+                </div>
+                <div class="sg-font">
+                    <span class="sg-font__label">Matn va interfeys</span>
+                    <div class="sg-font__sample">Aa</div>
+                    <h3 class="sg-font__name">Inter</h3>
+                    <p>400, 500, 600, 700 · system-ui zaxira</p>
+                    <p class="sg-font__abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">06</span>
+            <h2 class="sg-title">Font o'lchamlari</h2>
+            <div class="sg-table">
+                <div class="sg-row sg-row--head"><span>Element</span><span>Namuna</span><span>O'lcham</span><span>Shrift</span></div>
+                <div class="sg-row"><span>Hero sarlavha</span><span class="serif t-hero">Har bir sahifada</span><span>clamp(38px, 5.5vw, 66px)</span><span>Playfair 700 · lh 1.1</span></div>
+                <div class="sg-row"><span>Promo sarlavha</span><span class="serif t-44">Ikkita kitob oling</span><span>clamp(30px, 4vw, 44px)</span><span>Playfair 700</span></div>
+                <div class="sg-row"><span>Bo'lim sarlavhasi</span><span class="serif t-42">Sevimli mualliflar</span><span>clamp(28px, 4vw, 42px)</span><span>Playfair 700</span></div>
+                <div class="sg-row"><span>Obuna sarlavhasi</span><span class="serif t-34">Yangiliklar</span><span>clamp(26px, 3vw, 34px)</span><span>Playfair 700</span></div>
+                <div class="sg-row"><span>Statistika raqami</span><span class="serif t-34">10K+</span><span>34px</span><span>Playfair 700</span></div>
+                <div class="sg-row"><span>Kategoriya nomi</span><span class="serif t-26">Biznes</span><span>26px (katta karta 34px)</span><span>Playfair 700</span></div>
+                <div class="sg-row"><span>Kitob nomi</span><span class="serif t-19">O'tkan kunlar</span><span>19px</span><span>Playfair 700</span></div>
+                <div class="sg-row"><span>Fikr matni</span><span class="serif italic t-18">Juda chiroyli qadoq</span><span>18px · lh 1.6</span><span>Playfair italic</span></div>
+                <div class="sg-row"><span>Hero matni</span><span class="t-18">10 000 dan ortiq kitob</span><span>18px</span><span>Inter 400</span></div>
+                <div class="sg-row"><span>Asosiy matn</span><span class="t-16">Oddiy paragraf matni</span><span>16px · lh 1.6</span><span>Inter 400</span></div>
+                <div class="sg-row"><span>Menyu, tugma</span><span class="t-15 w-600">Xaridni boshlash</span><span>15px</span><span>Inter 500–600</span></div>
+                <div class="sg-row"><span>Ikkinchi matn</span><span class="t-14 soft">Abdulla Qodiriy</span><span>14px</span><span>Inter 400–500</span></div>
+                <div class="sg-row"><span>Eyebrow</span><span class="t-13 eyebrow">Yangi mavsum</span><span>13px · uppercase · .12em</span><span>Inter 600</span></div>
+                <div class="sg-row"><span>Badge, tag</span><span class="t-11 w-700">BESTSELLER</span><span>11–12px</span><span>Inter 600–700</span></div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">07</span>
+            <h2 class="sg-title">O'lchamlar, burchaklar, soyalar</h2>
+            <div class="sg-grid sg-grid--4">
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Radius</h3>
+                    <div class="sg-radius">
+                        <div class="r-14">14</div>
+                        <div class="r-24">24</div>
+                        <div class="r-32">32</div>
+                        <div class="r-pill">999</div>
+                    </div>
+                    <p>Ikon, feature · Karta · Katta blok · Tugma, tab</p>
+                </div>
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Soyalar</h3>
+                    <div class="sg-shadows">
+                        <div class="s-1">shadow</div>
+                        <div class="s-2">shadow-lg</div>
+                    </div>
+                    <p>0 10px 30px / .08 · 0 20px 50px / .15</p>
+                </div>
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Bo'shliqlar</h3>
+                    <ul class="sg-list">
+                        <li><span>Bo'lim padding</span><b>100px / 72px</b></li>
+                        <li><span>Container chet</span><b>clamp(16, 4vw, 64)</b></li>
+                        <li><span>Grid gap</span><b>20–24px</b></li>
+                        <li><span>Karta ichi</span><b>22–32px</b></li>
+                        <li><span>Sarlavha ostida</span><b>48px</b></li>
+                    </ul>
+                </div>
+                <div class="sg-card">
+                    <h3 class="sg-card__title">Breakpointlar</h3>
+                    <ul class="sg-list">
+                        <li><span>≤ 1100px</span><b>Qidiruv yashiriladi, 3 kitob</b></li>
+                        <li><span>≤ 960px</span><b>Menyu yashiriladi, 1 ustun</b></li>
+                        <li><span>≤ 768px</span><b>2 kitob, 2 kategoriya</b></li>
+                        <li><span>≤ 560px</span><b>Telefon, 1 ustun</b></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">08</span>
+            <h2 class="sg-title">Komponentlar</h2>
+            <div class="sg-components">
+                <div class="sg-comp">
+                    <span class="sg-comp__label">Tugmalar</span>
+                    <div class="sg-row-flex">
+                        <span class="b b--primary">Primary</span>
+                        <span class="b b--ghost">Ghost</span>
+                        <span class="b b--outline">Outline</span>
+                        <span class="b b--light">Light</span>
+                    </div>
+                </div>
+                <div class="sg-comp">
+                    <span class="sg-comp__label">Tablar</span>
+                    <div class="sg-row-flex">
+                        <span class="tab tab--active">Barchasi</span>
+                        <span class="tab">Badiiy</span>
+                        <span class="tab">Biznes</span>
+                    </div>
+                </div>
+                <div class="sg-comp">
+                    <span class="sg-comp__label">Teglar</span>
+                    <div class="sg-row-flex">
+                        <span class="tag">Bestseller</span>
+                        <span class="tag tag--green">Yangi</span>
+                        <span class="tag tag--accent">-20%</span>
+                    </div>
+                </div>
+                <div class="sg-comp">
+                    <span class="sg-comp__label">Doira tugmalar</span>
+                    <div class="sg-row-flex">
+                        <span class="circle circle--add"></span>
+                        <span class="circle circle--like">♥</span>
+                        <span class="circle circle--gold">-30%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">09</span>
+            <h2 class="sg-title">Animatsiyalar</h2>
+            <div class="sg-table">
+                <div class="sg-row sg-row--head"><span>Joy</span><span>Effekt</span><span>Vaqt</span><span>Texnika</span></div>
+                <div class="sg-row"><span>Preloader</span><span>Logo chiqadi, chiziq 0→100% to'ladi, ekran yo'qoladi</span><span>0.6s + 1.8s + 0.6s</span><span>CSS @keyframes</span></div>
+                <div class="sg-row"><span>Fikrlar</span><span>To'xtovsiz chapga suzadi, hover'da to'xtaydi</span><span>70s linear infinite</span><span>CSS + JS clone</span></div>
+                <div class="sg-row"><span>Kartalar</span><span>Hover'da 4–6px ko'tariladi, soya kattalashadi</span><span>0.3s ease</span><span>transform</span></div>
+                <div class="sg-row"><span>Muqovalar</span><span>Kattalashadi va −2° egiladi</span><span>0.4s ease</span><span>scale + rotate</span></div>
+                <div class="sg-row"><span>Hero kitoblar</span><span>Hover'da yelpig'ichdek ochiladi</span><span>0.5s ease</span><span>rotate + translate</span></div>
+                <div class="sg-row"><span>"+" tugma</span><span>90° aylanadi, rangi terrakotaga o'tadi</span><span>0.3s</span><span>::before / ::after</span></div>
+                <div class="sg-row"><span>Mavzu</span><span>Light ↔ Dark yumshoq o'tish</span><span>0.4s</span><span>CSS o'zgaruvchilar + JS toggle</span></div>
+            </div>
+        </section>
+
+        <section class="sg-section">
+            <span class="sg-num">10</span>
+            <h2 class="sg-title">G'oyalar — keyingi qadamlar</h2>
+            <div class="sg-grid sg-grid--3">
+                <div class="sg-idea"><b>Savat oynasi</b><p>Savat bosilganda o'ngdan panel chiqsin: kitoblar ro'yxati, soni, jami narx, "Buyurtma berish".</p></div>
+                <div class="sg-idea"><b>Jonli qidiruv</b><p>Yozish bilan kitob nomi va muallif bo'yicha kartalar filtrlansin.</p></div>
+                <div class="sg-idea"><b>Haqiqiy taymer</b><p>Aksiya taymeri JS bilan har soniya kamaysin, 0 bo'lganda "Aksiya tugadi".</p></div>
+                <div class="sg-idea"><b>Sonlarni saqlash</b><p>Like va savat sonlari localStorage'da saqlansin, sahifa yangilansa ham qolsin.</p></div>
+                <div class="sg-idea"><b>Scroll bilan menyu</b><p>Sahifa qaysi bo'limda bo'lsa, menyudagi o'sha link avtomatik faol bo'lsin.</p></div>
+                <div class="sg-idea"><b>Toast xabarlar</b><p>"Savatga qo'shildi" degan kichik xabar pastdan chiqib, 2 soniyada yo'qolsin.</p></div>
+                <div class="sg-idea"><b>Scroll animatsiyalar</b><p>Bo'limlar ekranga kirganda pastdan yumshoq chiqsin (IntersectionObserver).</p></div>
+                <div class="sg-idea"><b>Dark chaqnashini yo'qotish</b><p>Mavzu tekshiruvini head ichiga ko'chirib, sahifa ochilishidagi yorug' chaqnashni olib tashlash.</p></div>
+                <div class="sg-idea"><b>Mobil menyu</b><p>Kerak bo'lsa telefonda pastki tab-bar: Bosh sahifa, Kitoblar, Savat, Profil.</p></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="sg-footer">
+        <div class="sg-wrap">Kitobxon · Style Guide · 2026</div>
+    </footer>
+
+</body>
+</html>
