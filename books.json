@@ -1,0 +1,280 @@
+{
+    "kitoblar":  [
+                     {
+                         "id":  1,
+                         "nom":  "O'tkan kunlar",
+                         "muallif":  "Abdulla Qodiriy",
+                         "tur":  "badiiy",
+                         "rasm":  "img/otkan-kunlar.webp",
+                         "narx":  69000,
+                         "eskiNarx":  89000,
+                         "baho":  5,
+                         "sharhlar":  248,
+                         "teg":  {
+                                     "matn":  "Bestseller",
+                                     "tur":  "bestseller"
+                                 }
+                     },
+                     {
+                         "id":  2,
+                         "nom":  "Boy ota, kambag'al ota",
+                         "muallif":  "Robert Kiyosaki",
+                         "tur":  "biznes",
+                         "rasm":  "img/boy-ota.jpg",
+                         "narx":  75000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  512,
+                         "teg":  {
+                                     "matn":  "Yangi",
+                                     "tur":  "yangi"
+                                 }
+                     },
+                     {
+                         "id":  3,
+                         "nom":  "Emotsional intellekt",
+                         "muallif":  "Daniel Goleman",
+                         "tur":  "psixologiya",
+                         "rasm":  "img/emotional-intelligence.jpg",
+                         "narx":  82000,
+                         "eskiNarx":  null,
+                         "baho":  4,
+                         "sharhlar":  173,
+                         "teg":  null
+                     },
+                     {
+                         "id":  4,
+                         "nom":  "Kichkina shahzoda",
+                         "muallif":  "Antuan de Sent-Ekzyuperi",
+                         "tur":  "bolalar",
+                         "rasm":  "img/kichkina-shahzoda.jpg",
+                         "narx":  40000,
+                         "eskiNarx":  50000,
+                         "baho":  5,
+                         "sharhlar":  389,
+                         "teg":  {
+                                     "matn":  "-20%",
+                                     "tur":  "chegirma"
+                                 }
+                     },
+                     {
+                         "id":  5,
+                         "nom":  "Kecha va kunduz",
+                         "muallif":  "Cho'lpon",
+                         "tur":  "badiiy",
+                         "rasm":  "img/kecha-va-kunduz.webp",
+                         "narx":  58000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  201,
+                         "teg":  null
+                     },
+                     {
+                         "id":  6,
+                         "nom":  "Atom odatlar",
+                         "muallif":  "Jeyms Klir",
+                         "tur":  "biznes",
+                         "rasm":  "img/atom-odatlar.webp",
+                         "narx":  79000,
+                         "eskiNarx":  95000,
+                         "baho":  5,
+                         "sharhlar":  647,
+                         "teg":  {
+                                     "matn":  "Bestseller",
+                                     "tur":  "bestseller"
+                                 }
+                     },
+                     {
+                         "id":  7,
+                         "nom":  "Hayotga ha de",
+                         "muallif":  "Viktor Frankl",
+                         "tur":  "psixologiya",
+                         "rasm":  "img/hayotga-ha-de.webp",
+                         "narx":  64000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  296,
+                         "teg":  {
+                                     "matn":  "Yangi",
+                                     "tur":  "yangi"
+                                 }
+                     },
+                     {
+                         "id":  8,
+                         "nom":  "Sariq devni minib",
+                         "muallif":  "Xudoyberdi To'xtaboyev",
+                         "tur":  "bolalar",
+                         "rasm":  "img/sariq-dev.jpg",
+                         "narx":  45000,
+                         "eskiNarx":  null,
+                         "baho":  4,
+                         "sharhlar":  158,
+                         "teg":  null
+                     },
+                     {
+                         "id":  9,
+                         "nom":  "Sapiens",
+                         "muallif":  "Yuval Noah Harari",
+                         "tur":  "tarix",
+                         "rasm":  "img/sapiens.jpg",
+                         "narx":  88000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  412,
+                         "teg":  null
+                     },
+                     {
+                         "id":  10,
+                         "nom":  "A Brief History of Time",
+                         "muallif":  "Stephen Hawking",
+                         "tur":  "ilmiy",
+                         "rasm":  "img/vaqt-tarixi.jpg",
+                         "narx":  72000,
+                         "eskiNarx":  85000,
+                         "baho":  5,
+                         "sharhlar":  233,
+                         "teg":  {
+                                     "matn":  "-15%",
+                                     "tur":  "chegirma"
+                                 }
+                     },
+                     {
+                         "id":  11,
+                         "nom":  "The Great Gatsby",
+                         "muallif":  "F. Scott Fitzgerald",
+                         "tur":  "badiiy",
+                         "rasm":  "img/buyuk-getsbi.jpg",
+                         "narx":  54000,
+                         "eskiNarx":  null,
+                         "baho":  4,
+                         "sharhlar":  305,
+                         "teg":  null
+                     },
+                     {
+                         "id":  12,
+                         "nom":  "Crime and Punishment",
+                         "muallif":  "Fyodor Dostoevsky",
+                         "tur":  "badiiy",
+                         "rasm":  "img/jinoyat-va-jazo.jpg",
+                         "narx":  66000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  378,
+                         "teg":  {
+                                     "matn":  "Bestseller",
+                                     "tur":  "bestseller"
+                                 }
+                     },
+                     {
+                         "id":  13,
+                         "nom":  "Zero to One",
+                         "muallif":  "Peter Thiel",
+                         "tur":  "biznes",
+                         "rasm":  "img/noldan-birga.jpg",
+                         "narx":  78000,
+                         "eskiNarx":  null,
+                         "baho":  4,
+                         "sharhlar":  190,
+                         "teg":  {
+                                     "matn":  "Yangi",
+                                     "tur":  "yangi"
+                                 }
+                     },
+                     {
+                         "id":  14,
+                         "nom":  "Think and Grow Rich",
+                         "muallif":  "Napoleon Hill",
+                         "tur":  "biznes",
+                         "rasm":  "img/think-and-grow-rich.jpg",
+                         "narx":  69000,
+                         "eskiNarx":  80000,
+                         "baho":  5,
+                         "sharhlar":  521,
+                         "teg":  {
+                                     "matn":  "Bestseller",
+                                     "tur":  "bestseller"
+                                 }
+                     },
+                     {
+                         "id":  15,
+                         "nom":  "Deep Work",
+                         "muallif":  "Cal Newport",
+                         "tur":  "biznes",
+                         "rasm":  "img/deep-work.jpg",
+                         "narx":  74000,
+                         "eskiNarx":  null,
+                         "baho":  4,
+                         "sharhlar":  167,
+                         "teg":  null
+                     },
+                     {
+                         "id":  16,
+                         "nom":  "Thinking, Fast and Slow",
+                         "muallif":  "Daniel Kahneman",
+                         "tur":  "psixologiya",
+                         "rasm":  "img/fikrlash.jpg",
+                         "narx":  92000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  284,
+                         "teg":  null
+                     },
+                     {
+                         "id":  17,
+                         "nom":  "The 7 Habits of Highly Effective People",
+                         "muallif":  "Stephen R. Covey",
+                         "tur":  "psixologiya",
+                         "rasm":  "img/yetti-odat.jpg",
+                         "narx":  84000,
+                         "eskiNarx":  98000,
+                         "baho":  5,
+                         "sharhlar":  436,
+                         "teg":  {
+                                     "matn":  "-14%",
+                                     "tur":  "chegirma"
+                                 }
+                     },
+                     {
+                         "id":  18,
+                         "nom":  "Harry Potter and the Sorcerer's Stone",
+                         "muallif":  "J. K. Rowling",
+                         "tur":  "bolalar",
+                         "rasm":  "img/garri-potter.jpg",
+                         "narx":  95000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  702,
+                         "teg":  {
+                                     "matn":  "Bestseller",
+                                     "tur":  "bestseller"
+                                 }
+                     },
+                     {
+                         "id":  19,
+                         "nom":  "Guns, Germs, and Steel",
+                         "muallif":  "Jared Diamond",
+                         "tur":  "tarix",
+                         "rasm":  "img/guns-germs-steel.jpg",
+                         "narx":  89000,
+                         "eskiNarx":  null,
+                         "baho":  4,
+                         "sharhlar":  144,
+                         "teg":  null
+                     },
+                     {
+                         "id":  20,
+                         "nom":  "Cosmos",
+                         "muallif":  "Carl Sagan",
+                         "tur":  "ilmiy",
+                         "rasm":  "img/kosmos.jpg",
+                         "narx":  81000,
+                         "eskiNarx":  null,
+                         "baho":  5,
+                         "sharhlar":  259,
+                         "teg":  {
+                                     "matn":  "Yangi",
+                                     "tur":  "yangi"
+                                 }
+                     }
+                 ]
+}

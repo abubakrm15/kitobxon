@@ -2208,3 +2208,11 @@ body.tun .toast {
         padding: 32px 24px;
     }
 }
+
+
+.yuklanmoqda {
+    grid-column: 1 / -1;
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--ink-soft);
+}

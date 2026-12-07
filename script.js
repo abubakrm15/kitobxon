@@ -81,6 +81,59 @@ function skrollHolati() {
 window.addEventListener("scroll", skrollHolati, { passive: true });
 skrollHolati();
 
+/* ---------- Kitoblarni books.json dan yuklash ---------- */
+
+const kitoblarIch = document.getElementById("kitoblarIch");
+const sevimliIkon =
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">' +
+    '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/></svg>';
+
+function matnTozala(matn) {
+    const el = document.createElement("div");
+    el.textContent = matn;
+    return el.innerHTML.replace(/"/g, "&quot;");
+}
+
+function kitobKartasi(k) {
+    const yulduz = "★".repeat(k.baho) + "☆".repeat(5 - k.baho);
+    const teg = k.teg
+        ? '<span class="teg' + (k.teg.tur === "bestseller" ? "" : " teg-" + k.teg.tur) + '">' + matnTozala(k.teg.matn) + "</span>"
+        : "";
+    const eski = k.eskiNarx ? '<span class="narx-eski">' + k.eskiNarx.toLocaleString("ru-RU").replace(/ /g, " ") + "</span>" : "";
+
+    return (
+        '<article class="kitob" data-id="' + k.id + '" data-tur="' + matnTozala(k.tur) + '">' +
+            '<div class="kitob-rasm">' + teg +
+                '<button class="like" data-id="' + k.id + '" aria-label="Sevimlilarga qo\'shish">' + sevimliIkon + "</button>" +
+                '<img src="' + matnTozala(k.rasm) + '" alt="' + matnTozala(k.nom) + '" class="muqova" loading="lazy">' +
+            "</div>" +
+            '<div class="kitob-ich">' +
+                '<div class="baho" data-baho="' + k.baho + '">' + yulduz + ' <span class="baho-son">(' + k.sharhlar + ")</span></div>" +
+                '<h3 class="kitob-nom">' + matnTozala(k.nom) + "</h3>" +
+                '<p class="kitob-muallif">' + matnTozala(k.muallif) + "</p>" +
+                '<div class="kitob-past">' +
+                    '<div class="narx"><span class="narx-hozir">' + narxFormat(k.narx) + "</span>" + eski + "</div>" +
+                    '<button class="savat-btn" data-id="' + k.id + '" aria-label="Savatga qo\'shish">+</button>' +
+                "</div>" +
+            "</div>" +
+        "</article>"
+    );
+}
+
+try {
+    const javob = await fetch("books.json");
+
+    if (!javob.ok) {
+        throw new Error("books.json topilmadi");
+    }
+
+    const malumot = await javob.json();
+    kitoblarIch.innerHTML = malumot.kitoblar.map(kitobKartasi).join("");
+} catch (xato) {
+    kitoblarIch.innerHTML =
+        '<p class="yuklanmoqda">Kitoblarni yuklab bo\'lmadi. Saytni server orqali oching (masalan, Live Server).</p>';
+}
+
 /* ---------- Kitoblar ro'yxati: filtr + qidiruv ---------- */
 
 const tabButtons = document.querySelectorAll(".tab");
